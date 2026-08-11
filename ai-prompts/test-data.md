@@ -14,6 +14,11 @@
 - **AI Response Summary:** Added a quantity edge set (0, 1, 9999) for the cart quantity test, a 41-character first name (one over the documented `maxLength: 40`) for a field-boundary case, and a "register with an already-used email" case reusing the run's own generated email a second time to deterministically trigger the 409 path.
 - **Validation Notes:** maxLength values (first_name 40, last_name 20, street 70, etc.) were read directly from `UserRequest` in `openapi-spec.json`, not assumed.
 
+### Entry 3
+- **Prompt:** "The initial billing address (Testville/Florida/Germany) is getting a 422 from POST /invoices during automation. Fix the test data."
+- **AI Response Summary:** The invoice endpoint cross-validates `billing_city`/`billing_state` against `billing_country` server-side; "Testville"/"Florida" isn't a real place in Germany. Switched to the assessment's own example address (`Zoey Shore` / `Hesselbury` / `Florida` / country `Togo`, ISO `TG` / `1234AA`), confirmed live via a direct API call to return `201`. This became the single canonical address (`CANONICAL_ADDRESS` in `utils/dataGenerator.js`) reused by registration, the UI checkout form, and the API invoice payload, instead of each test inventing its own combination.
+- **Validation Notes:** Re-verified with a direct `POST /invoices` call before wiring it into automation (not just assumed from the assessment's example). Also confirmed the mismatched-address *negative* case (city "Hesselbury" + country "Germany") reliably 422s, and used that combination for the TC-06 regression test.
+
 ---
 
 ## Data Sets
@@ -26,12 +31,12 @@ email: qa.<run-timestamp>@toolshop-test.com   (unique per run)
 password: Qa@Test1234
 phone: 0987654321
 dob: 1990-05-15
-address:
-  street: 1 Test Street
-  city: Testville
+address:                          (= CANONICAL_ADDRESS, confirmed live to pass billing validation)
+  street: Zoey Shore
+  city: Hesselbury
   state: Florida
-  country: Germany   (Toolshop expects a country name string; not ISO-restricted per schema)
-  postal_code: 12345
+  country: Togo                   (selected by label in the UI's country dropdown)
+  postal_code: 1234AA
 ```
 
 ### API Valid User (used by API automation smoke — separate account from UI to keep suites independent)
@@ -45,25 +50,26 @@ Matches `UserRequest` in the OpenAPI spec (required: first_name, last_name, emai
 
 ### Billing Address (checkout / invoice payload)
 ```
-billing_street: 1 Test Street
-billing_city: Testville
+billing_street: Zoey Shore
+billing_city: Hesselbury
 billing_state: Florida
-billing_country: Germany
-billing_postal_code: 12345
+billing_country: TG
+billing_postal_code: 1234AA
 payment_method: cash-on-delivery
 payment_details: {}
 ```
-Matches the assessment's own example `POST /invoices` body, with `cart_id` substituted at runtime from the cart created earlier in the same test.
+Matches the assessment's own example `POST /invoices` body, with `cart_id` substituted at runtime from the cart created earlier in the same test. Confirmed live (direct API call) to return `201` rather than assumed.
 
 ### Edge / Negative Data
 | Case | Value | Used by |
 |---|---|---|
 | Duplicate email | Same email as the run's freshly-registered user | Regression: duplicate registration → expect 409 |
 | Invalid login password | Correct email + `WrongPass123!` | TC-03 |
-| Cart quantity: zero | `quantity: 0` | Regression: quantity edge case |
-| Cart quantity: large | `quantity: 9999` | Regression: quantity edge case |
+| Cart quantity: zero | `quantity: 0` | Regression: quantity edge case (confirmed live: API returns 404, cart item left unchanged) |
+| Cart quantity: large | `quantity: 9999` (beyond stock) | Regression: quantity edge case (confirmed live: also 404, cart item left unchanged) |
 | Empty cart | Newly created cart, no items added | TC-08 |
 | Oversized first name | 41 chars (`"A".repeat(41)`) | Regression: field boundary |
+| Mismatched billing address | city `Hesselbury` / state `Florida` + country `Germany` (inconsistent) | TC-06: confirmed live to return 422 `"billing_country does not match the entered address"` |
 
 ## Environment Assumptions
 - Tests run against the public deployed environment (`https://practicesoftwaretesting.com` / `https://api.practicesoftwaretesting.com`) — no local seed data control, so tests only ever create their own data and never assume a specific pre-existing catalog product beyond "at least one in-stock product exists" (fetched dynamically via `GET /products`, not hardcoded by ID).
