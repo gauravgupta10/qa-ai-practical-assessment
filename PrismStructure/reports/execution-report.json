@@ -111,14 +111,20 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7254,
+                  "duration": 6338,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-08-11T08:49:24.773Z",
+                  "startTime": "2026-08-11T11:03:16.067Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\test-results\\regression-auth-negative-T-5669a--with-an-incorrect-password-ui\\test-finished-1.png"
+                    }
+                  ]
                 }
               ],
               "status": "expected"
@@ -126,7 +132,7 @@
           ],
           "id": "34d1edc1c5b0f73f3107-781e2e132b953601151d",
           "file": "ui/regression/auth-negative.spec.js",
-          "line": 6,
+          "line": 7,
           "column": 1
         }
       ]
@@ -155,14 +161,20 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 14698,
+                  "duration": 13384,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-08-11T08:49:32.895Z",
+                  "startTime": "2026-08-11T11:03:25.575Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\test-results\\regression-checkout-edge-T-c6a14--required-fields-left-empty-ui\\test-finished-1.png"
+                    }
+                  ]
                 }
               ],
               "status": "expected"
@@ -170,7 +182,7 @@
           ],
           "id": "0323081d69c8384052f9-2a54acdbc7551c770243",
           "file": "ui/regression/checkout-edge.spec.js",
-          "line": 7,
+          "line": 8,
           "column": 1
         },
         {
@@ -191,14 +203,20 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8189,
+                  "duration": 6227,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-08-11T08:49:47.618Z",
+                  "startTime": "2026-08-11T11:03:38.967Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\test-results\\regression-checkout-edge-T-b2f01-cked-when-the-cart-is-empty-ui\\test-finished-1.png"
+                    }
+                  ]
                 }
               ],
               "status": "expected"
@@ -206,7 +224,7 @@
           ],
           "id": "0323081d69c8384052f9-11a82b8331349dcb42da",
           "file": "ui/regression/checkout-edge.spec.js",
-          "line": 33,
+          "line": 35,
           "column": 1
         }
       ]
@@ -235,14 +253,20 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7652,
+                  "duration": 5722,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-08-11T08:49:55.854Z",
+                  "startTime": "2026-08-11T11:03:45.205Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\test-results\\smoke-auth-TC-01-TC-02-reg-266a7-g-in-with-those-credentials-ui\\test-finished-1.png"
+                    }
+                  ]
                 }
               ],
               "status": "expected"
@@ -250,7 +274,7 @@
           ],
           "id": "b2ef59f4a9b71db0030d-b8832855662278255910",
           "file": "ui/smoke/auth.spec.js",
-          "line": 6,
+          "line": 7,
           "column": 1
         }
       ]
@@ -265,7 +289,7 @@
         {
           "title": "Cash on Delivery checkout",
           "file": "ui/smoke/checkout.spec.js",
-          "line": 8,
+          "line": 9,
           "column": 6,
           "specs": [
             {
@@ -286,14 +310,20 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 14459,
+                      "duration": 12361,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T08:50:03.570Z",
+                      "startTime": "2026-08-11T11:03:50.939Z",
                       "annotations": [],
-                      "attachments": []
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\test-results\\smoke-checkout-Cash-on-Del-36e9a-to-cart-and-update-quantity-ui\\test-finished-1.png"
+                        }
+                      ]
                     }
                   ],
                   "status": "expected"
@@ -301,7 +331,7 @@
               ],
               "id": "b90864868d04a5ff8df5-6c769174ce4196899fc0",
               "file": "ui/smoke/checkout.spec.js",
-              "line": 9,
+              "line": 10,
               "column": 3
             },
             {
@@ -322,14 +352,20 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 32611,
+                      "duration": 29801,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T08:50:18.050Z",
+                      "startTime": "2026-08-11T11:04:03.309Z",
                       "annotations": [],
-                      "attachments": []
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\test-results\\smoke-checkout-Cash-on-Del-3ce92-e-visible-under-My-Invoices-ui\\test-finished-1.png"
+                        }
+                      ]
                     }
                   ],
                   "status": "expected"
@@ -337,7 +373,7 @@
               ],
               "id": "b90864868d04a5ff8df5-55af57ab4c065d48bc9d",
               "file": "ui/smoke/checkout.spec.js",
-              "line": 25,
+              "line": 27,
               "column": 3
             }
           ]
@@ -368,12 +404,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1610,
+                  "duration": 1424,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-08-11T08:50:52.349Z",
+                  "startTime": "2026-08-11T11:04:34.085Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -404,12 +440,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1359,
+                  "duration": 1419,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-08-11T08:50:54.012Z",
+                  "startTime": "2026-08-11T11:04:35.549Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -450,7 +486,7 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 2545,
+                  "duration": 2436,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m201\u001b[39m",
                     "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m201\u001b[39m\n    at C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\tests\\api\\regression\\invoice-edge-cases.spec.js:47:32",
@@ -474,7 +510,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-08-11T08:50:55.389Z",
+                  "startTime": "2026-08-11T11:04:36.975Z",
                   "annotations": [
                     {
                       "type": "fail",
@@ -526,12 +562,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 10112,
+                  "duration": 7082,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-08-11T08:50:57.980Z",
+                  "startTime": "2026-08-11T11:04:39.420Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -577,12 +613,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2185,
+                      "duration": 1957,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T08:51:08.172Z",
+                      "startTime": "2026-08-11T11:04:46.521Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -613,12 +649,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3888,
+                      "duration": 3488,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T08:51:10.388Z",
+                      "startTime": "2026-08-11T11:04:48.485Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -649,12 +685,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 4672,
+                      "duration": 4063,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T08:51:14.302Z",
+                      "startTime": "2026-08-11T11:04:51.983Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -674,8 +710,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-08-11T08:49:23.133Z",
-    "duration": 115927.113,
+    "startTime": "2026-08-11T11:03:15.607Z",
+    "duration": 100482.807,
     "expected": 13,
     "skipped": 0,
     "unexpected": 0,

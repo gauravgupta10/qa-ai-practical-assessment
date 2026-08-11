@@ -5,12 +5,18 @@ Testing the [Toolshop](https://practicesoftwaretesting.com/) demo ecommerce app 
 ## Repository Structure
 ```
 qa-ai-practical-assessment/
-├── FunctionalTestCase.csv       Manual test cases (functional/negative/edge, Smoke/Regression)
-├── PrismStructure/              Playwright automation (UI + API)
-├── project-info.md              AI workflow write-up
-├── readme.md                    This file
-├── openapi-spec.json            Live-fetched OpenAPI contract for the Toolshop API (reference)
-└── ai-prompts/                  Prompt history per phase
+├── FunctionalTestCase.csv         Manual test cases (functional/negative/edge, Smoke/Regression)
+├── api-test-scenarios.md          API test scenarios (standalone, separate from the automation code)
+├── automation-opportunities.md    What's automated vs. candidates vs. deliberately manual, with rationale
+├── defect-report.md               Defect reports / root cause analysis (3 confirmed defects)
+├── exploratory-testing-notes.md   Session-based exploratory testing notes
+├── project-info.md                Full AI-assisted QA workflow write-up
+├── tool-workflow.md               AI tool workflow, phase by phase (companion to project-info.md)
+├── readme.md                      This file
+├── openapi-spec.json              Live-fetched OpenAPI contract for the Toolshop API (reference)
+├── execution-evidence/            Screenshots + a README indexing the evidence
+├── PrismStructure/                Playwright automation (UI + API)
+└── ai-prompts/                    Prompt history per phase
     ├── requirements-and-planning.md
     ├── test-design.md
     ├── test-data.md
@@ -55,11 +61,13 @@ npx playwright test tests/ui/smoke/checkout.spec.js
 
 Tests run against the live, shared `practicesoftwaretesting.com` demo instance (not a local/dedicated environment), so `retries: 2` and a 60s test timeout are configured in `playwright.config.js` to absorb its response-time variance without masking real failures — see `ai-prompts/automation-and-debugging.md` Entry 9. In practice the full suite passes cleanly without needing any retries on a typical run.
 
-## Reports
+## Reports & Evidence
 - **HTML report:** `PrismStructure/reports/html-report/index.html` — view with `npx playwright show-report reports/html-report`
 - **JSON execution report:** `PrismStructure/reports/execution-report.json`
-- **Failure evidence** (screenshots/videos/traces): `PrismStructure/test-results/` (only populated on a failing run — inspect a trace with `npx playwright show-trace <path>`)
+- **Screenshots:** `execution-evidence/screenshots/` — one per test at its key assertion point, plus a summary shot of the HTML report; see `execution-evidence/README.md`
+- **Failure-only evidence** (videos/traces): `PrismStructure/test-results/` (gitignored, regenerated per run — only populated when something fails; inspect a trace with `npx playwright show-trace <path>`)
 
 ## Notes
-- One API regression test (`API-06`, empty-cart invoice creation) is marked with Playwright's `test.fail()` — this is a confirmed defect in the application (the endpoint currently accepts an empty cart), encoded as an *expected* failure so it's visible in the report rather than hidden or deleted. See `ai-prompts/automation-and-debugging.md` for the full list of findings.
+- One API regression test (`API-06`, empty-cart invoice creation) is marked with Playwright's `test.fail()` — this is a confirmed defect in the application (the endpoint currently accepts an empty cart), encoded as an *expected* failure so it's visible in the report rather than hidden or deleted. Full defect list with root cause analysis in `defect-report.md`.
 - Test data is generated fresh per run (timestamp-unique emails) since there's no environment reset available on a shared public demo instance.
+- See `automation-opportunities.md` for what's automated vs. deliberately left for a future pass, and `exploratory-testing-notes.md` for the session-based investigation that found two of the three defects.
