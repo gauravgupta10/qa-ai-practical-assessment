@@ -3,6 +3,7 @@ const { registerAndLogin } = require('../../../fixtures/uiAuth');
 const { CatalogPage } = require('../../../pages/CatalogPage');
 const { ProductPage } = require('../../../pages/ProductPage');
 const { CheckoutPage } = require('../../../pages/CheckoutPage');
+const { captureEvidence } = require('../../../utils/evidence');
 
 test('TC-06 checkout cannot proceed past billing address with required fields left empty', { tag: '@regression' }, async ({ page }) => {
   // Redefined twice from the assessment's literal "single click must not create an invoice"
@@ -28,6 +29,7 @@ test('TC-06 checkout cannot proceed past billing address with required fields le
   await checkout.selectCountryLeavingRestOfAddressEmpty(user.address);
 
   await expect(checkout.proceed3).toBeDisabled();
+  await captureEvidence(page, 'TC-06-proceed-disabled-incomplete-address');
 });
 
 test('TC-08 checkout is blocked when the cart is empty', { tag: '@regression' }, async ({ page }) => {
@@ -41,4 +43,5 @@ test('TC-08 checkout is blocked when the cart is empty', { tag: '@regression' },
   // for both "not visible" and "not present in the DOM", which covers this case.
   await expect(checkout.proceed1).toBeHidden();
   await expect(checkout.cartTotal).toBeHidden();
+  await captureEvidence(page, 'TC-08-empty-cart-checkout-blocked');
 });

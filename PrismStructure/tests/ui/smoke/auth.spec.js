@@ -2,6 +2,7 @@ const { test, expect } = require('@playwright/test');
 const { RegisterPage } = require('../../../pages/RegisterPage');
 const { LoginPage } = require('../../../pages/LoginPage');
 const { validUser } = require('../../../utils/dataGenerator');
+const { captureEvidence } = require('../../../utils/evidence');
 
 test('TC-01/TC-02 register a new user and log in with those credentials', { tag: '@smoke' }, async ({ page }) => {
   const user = validUser({ prefix: 'ui' });
@@ -17,4 +18,5 @@ test('TC-01/TC-02 register a new user and log in with those credentials', { tag:
   await loginPage.login(user.email, user.password);
   await expect(page).toHaveURL(/\/account/);
   expect(await loginPage.isLoggedIn()).toBe(true);
+  await captureEvidence(page, 'TC-01-02-registered-and-logged-in');
 });
