@@ -53,7 +53,7 @@ npx playwright test --grep @regression
 npx playwright test tests/ui/smoke/checkout.spec.js
 ```
 
-Tests run against the live, shared `practicesoftwaretesting.com` demo instance (not a local/dedicated environment), so `retries: 1` and a 60s test timeout are configured in `playwright.config.js` to absorb its response-time variance without masking real failures — see `ai-prompts/automation-and-debugging.md` Entry 9.
+Tests run against the live, shared `practicesoftwaretesting.com` demo instance (not a local/dedicated environment), so `retries: 2` and a 60s test timeout are configured in `playwright.config.js` to absorb its response-time variance without masking real failures — see `ai-prompts/automation-and-debugging.md` Entry 9. In practice the full suite passes cleanly without needing any retries on a typical run.
 
 ## Reports
 - **HTML report:** `PrismStructure/reports/html-report/index.html` — view with `npx playwright show-report reports/html-report`

@@ -1,0 +1,684 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\playwright.config.js",
+    "rootDir": "C:/Users/Gaurav Gupta/Downloads/New folder/qa-ai-practical-assessment/PrismStructure/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Gaurav Gupta/Downloads/New folder/qa-ai-practical-assessment/PrismStructure/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui",
+        "name": "ui",
+        "testDir": "C:/Users/Gaurav Gupta/Downloads/New folder/qa-ai-practical-assessment/PrismStructure/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Gaurav Gupta/Downloads/New folder/qa-ai-practical-assessment/PrismStructure/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api",
+        "name": "api",
+        "testDir": "C:/Users/Gaurav Gupta/Downloads/New folder/qa-ai-practical-assessment/PrismStructure/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/execution-report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui\\regression\\auth-negative.spec.js",
+      "file": "ui/regression/auth-negative.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-03 login fails with an incorrect password",
+          "ok": true,
+          "tags": [
+            "regression"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7254,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-08-11T08:49:24.773Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "34d1edc1c5b0f73f3107-781e2e132b953601151d",
+          "file": "ui/regression/auth-negative.spec.js",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "ui\\regression\\checkout-edge.spec.js",
+      "file": "ui/regression/checkout-edge.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-06 checkout cannot proceed past billing address with required fields left empty",
+          "ok": true,
+          "tags": [
+            "regression"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14698,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-08-11T08:49:32.895Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0323081d69c8384052f9-2a54acdbc7551c770243",
+          "file": "ui/regression/checkout-edge.spec.js",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "TC-08 checkout is blocked when the cart is empty",
+          "ok": true,
+          "tags": [
+            "regression"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8189,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-08-11T08:49:47.618Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0323081d69c8384052f9-11a82b8331349dcb42da",
+          "file": "ui/regression/checkout-edge.spec.js",
+          "line": 33,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "ui\\smoke\\auth.spec.js",
+      "file": "ui/smoke/auth.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-01/TC-02 register a new user and log in with those credentials",
+          "ok": true,
+          "tags": [
+            "smoke"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7652,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-08-11T08:49:55.854Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b2ef59f4a9b71db0030d-b8832855662278255910",
+          "file": "ui/smoke/auth.spec.js",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "ui\\smoke\\checkout.spec.js",
+      "file": "ui/smoke/checkout.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Cash on Delivery checkout",
+          "file": "ui/smoke/checkout.spec.js",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-04 add multiple items to cart and update quantity",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14459,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T08:50:03.570Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b90864868d04a5ff8df5-6c769174ce4196899fc0",
+              "file": "ui/smoke/checkout.spec.js",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-05/TC-07 COD checkout with a valid address creates an invoice visible under My Invoices",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 32611,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T08:50:18.050Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b90864868d04a5ff8df5-55af57ab4c065d48bc9d",
+              "file": "ui/smoke/checkout.spec.js",
+              "line": 25,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\regression\\invoice-edge-cases.spec.js",
+      "file": "api/regression/invoice-edge-cases.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "API-04 login fails with an incorrect password",
+          "ok": true,
+          "tags": [
+            "regression"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1610,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-08-11T08:50:52.349Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "15eae18803c88e85615c-aa0c03753e9a09263bc2",
+          "file": "api/regression/invoice-edge-cases.spec.js",
+          "line": 8,
+          "column": 1
+        },
+        {
+          "title": "API-05 registering with an already-used email is rejected (409)",
+          "ok": true,
+          "tags": [
+            "regression"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1359,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-08-11T08:50:54.012Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "15eae18803c88e85615c-c43730c8f26949fc9bb8",
+          "file": "api/regression/invoice-edge-cases.spec.js",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "API-06 invoice creation is rejected for a cart with zero items",
+          "ok": true,
+          "tags": [
+            "regression"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "Defect: POST /invoices accepts an empty cart (returns 201) instead of rejecting it with 4xx.",
+                  "location": {
+                    "file": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\tests\\api\\regression\\invoice-edge-cases.spec.js",
+                    "line": 34,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2545,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m201\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m201\u001b[39m\n    at C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\tests\\api\\regression\\invoice-edge-cases.spec.js:47:32",
+                    "location": {
+                      "file": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\tests\\api\\regression\\invoice-edge-cases.spec.js",
+                      "column": 32,
+                      "line": 47
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 45 |\u001b[39m   \u001b[36mconst\u001b[39m invoices \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mInvoiceClient\u001b[39m(request)\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m   \u001b[36mconst\u001b[39m invoiceResp \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m invoices\u001b[33m.\u001b[39mcreate({ \u001b[33m...\u001b[39mbillingAddress()\u001b[33m,\u001b[39m cart_id\u001b[33m:\u001b[39m cartId }\u001b[33m,\u001b[39m token)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 47 |\u001b[39m   expect(invoiceResp\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 48 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 49 |\u001b[39m\n \u001b[90m 50 |\u001b[39m test(\u001b[32m'API-07 cart quantity edge values (0 and above stock) are rejected, not silently accepted'\u001b[39m\u001b[33m,\u001b[39m { tag\u001b[33m:\u001b[39m \u001b[32m'@regression'\u001b[39m }\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ request }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\tests\\api\\regression\\invoice-edge-cases.spec.js",
+                        "column": 32,
+                        "line": 47
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m201\u001b[39m\n\n  45 |   const invoices = new InvoiceClient(request);\n  46 |   const invoiceResp = await invoices.create({ ...billingAddress(), cart_id: cartId }, token);\n> 47 |   expect(invoiceResp.status()).toBeGreaterThanOrEqual(400);\n     |                                ^\n  48 | });\n  49 |\n  50 | test('API-07 cart quantity edge values (0 and above stock) are rejected, not silently accepted', { tag: '@regression' }, async ({ request }) => {\n    at C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\tests\\api\\regression\\invoice-edge-cases.spec.js:47:32"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-08-11T08:50:55.389Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "Defect: POST /invoices accepts an empty cart (returns 201) instead of rejecting it with 4xx.",
+                      "location": {
+                        "file": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\tests\\api\\regression\\invoice-edge-cases.spec.js",
+                        "line": 34,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\test-results\\regression-invoice-edge-ca-7e10c--for-a-cart-with-zero-items-api\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Gaurav Gupta\\Downloads\\New folder\\qa-ai-practical-assessment\\PrismStructure\\tests\\api\\regression\\invoice-edge-cases.spec.js",
+                    "column": 32,
+                    "line": 47
+                  }
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "15eae18803c88e85615c-12a3b16bf34aee44c26e",
+          "file": "api/regression/invoice-edge-cases.spec.js",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "API-07 cart quantity edge values (0 and above stock) are rejected, not silently accepted",
+          "ok": true,
+          "tags": [
+            "regression"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10112,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-08-11T08:50:57.980Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "15eae18803c88e85615c-72765bbcf26f88022ea5",
+          "file": "api/regression/invoice-edge-cases.spec.js",
+          "line": 50,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "api\\smoke\\auth-cart-invoice.spec.js",
+      "file": "api/smoke/auth-cart-invoice.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Auth, cart, and invoice lifecycle",
+          "file": "api/smoke/auth-cart-invoice.spec.js",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-01 register, login, and retrieve current user with the bearer token",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2185,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T08:51:08.172Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f8402a337d0dbfb5c083-edb58c300f03e7ff5c00",
+              "file": "api/smoke/auth-cart-invoice.spec.js",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "API-02 create a cart and add a product to it",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3888,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T08:51:10.388Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f8402a337d0dbfb5c083-844366749b42f8438f6c",
+              "file": "api/smoke/auth-cart-invoice.spec.js",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "API-03 generate an invoice via Cash on Delivery and see it in the invoice list",
+              "ok": true,
+              "tags": [
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4672,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T08:51:14.302Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f8402a337d0dbfb5c083-d14e5f047957d9b495ac",
+              "file": "api/smoke/auth-cart-invoice.spec.js",
+              "line": 53,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-08-11T08:49:23.133Z",
+    "duration": 115927.113,
+    "expected": 13,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
